@@ -1,0 +1,50 @@
+{
+  "store": {
+    "name": "寶可夢中心台北",
+    "rating": "4.1",
+    "total_reviews": "4,521"
+  },
+  "url": "https://www.google.com/maps/place/寶可夢中心台北/...",
+  "sort_by": "all",
+  "sort_label": "四種排序合併去重",
+  "scraped_at": "2026-05-14T13:57:00",
+  "reviews_count": 5,
+  "_note": "This is a 5-review example for demo only. Real scrape returns 50-80 reviews. Names are masked for privacy.",
+  "reviews": [
+    {
+      "id": "[REDACTED]",
+      "username": "蔡***",
+      "text": "以往來好幾次的經驗都還不錯，直到今天，有個體型比較寬鬆的店員，明明顧客就在挑選產品中，店員為了補貨竟然要客人讓開來，過程態度雖然是好的，但把客人晾在後面自顧自的補貨，店員讓人感到了工作倦怠的社畜感，我真的在寶可夢中心嗎😳😳😳 …",
+      "stars": 3,
+      "time": "1 天前"
+    },
+    {
+      "id": "[REDACTED]",
+      "username": "早***",
+      "text": "服務人員態度很好！皮卡丘見面會很值得🥰🥰超級可愛 …",
+      "stars": 5,
+      "time": "2 天前"
+    },
+    {
+      "id": "[REDACTED]",
+      "username": "N***",
+      "text": "商人及牛群太捧場的關係\n熱門商品不如國外齊全\n新品8成7都Sold Out …",
+      "stars": 4,
+      "time": "上次編輯：3 天前"
+    },
+    {
+      "id": "[REDACTED]",
+      "username": "Y***",
+      "text": "寶可夢迷買周邊必來",
+      "stars": 5,
+      "time": "3 天前"
+    },
+    {
+      "id": "[REDACTED]",
+      "username": "M***",
+      "text": "為了收集生日禮來的，謝謝店員的生日問候，因為語言的關係，跟日文比起來還是有些微差異，我能理解。很開心也謝謝店員的勇氣，拿著卡片也有細心的店員看見，也會給上祝福，平日去感受很好，不用拿取券子等待。",
+      "stars": 5,
+      "time": "4 天前"
+    }
+  ]
+}
